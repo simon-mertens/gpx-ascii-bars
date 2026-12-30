@@ -1,0 +1,1 @@
+Streams CSV track diff stats from stdin, skips comment lines beginning with hash marks, and draws a minimal ASCII bar chart.
